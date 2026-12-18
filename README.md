@@ -55,8 +55,6 @@ pip install -r requirements.txt
 python main.py
 ```
 
-Якщо виникне помилка імпорту `src`, запускайте тести через `python -m pytest tests/ -v`.
-
 ## Основні результати
 
 | Модель | Accuracy | Precision | Recall | F1-score | Recall (клас 0) | ROC-AUC |
